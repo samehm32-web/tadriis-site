@@ -1057,6 +1057,8 @@ body.no-intro .hs-strip .st0{animation-delay:.2s}body.no-intro .hs-strip .st1{an
 /* Header sign-up button: compact, so the nav stays quiet */
 nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;line-height:1.2;align-self:center}
 @media (max-width:420px){nav.top .signup{padding:var(--s2) var(--s3);font-size:13px}}
+/* Teacher-written text keeps its own direction but lines up with the page */
+html[dir=rtl] main [dir=auto]{text-align:right}html[dir=ltr] main [dir=auto]{text-align:left}
 </style>
 </head>
 <body>
@@ -1111,7 +1113,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       hint: 'Try words like Tajweed, Grade 7 or beginner Arabic.', match: 'Best match:', comma: ', ',
       back: 'Back', home: 'Home', sample: 'Sample profile', min: 'min', all: 'All',
       listTitle: { ar: 'Arabic teachers', qu: 'Quran & Islamic teachers', ma: 'Math teachers' },
-      count: '{n} teachers match', count1: '1 teacher matches', none: 'No teachers match this choice yet. Try another option.',
+      count: '{n} teachers can be booked now', count1: '1 teacher can be booked now', none: 'No teachers match this choice yet. Try another option.',
       viewProfile: 'View profile', nextAvail: 'Next available: {t}', speaks: 'Speaks {l}', from: 'From',
       samplesNote: 'These are sample profiles to show how the platform will look. Prices are in US dollars; students will see their own currency.',
       about: 'About', teaches: 'Teaches', creds: 'Qualifications', lessonsH: 'Lessons and prices', reviewsH: 'Reviews',
@@ -1193,7 +1195,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       hint: 'جرّب كلمات مثل: تجويد، الصف 7، عربي مبتدئ.', match: 'أفضل نتيجة:', comma: '، ',
       back: 'رجوع', home: 'الرئيسية', sample: 'ملف تجريبي', min: 'دقيقة', all: 'الكل',
       listTitle: { ar: 'معلّمو اللغة العربية', qu: 'معلّمو القرآن والدراسات الإسلامية', ma: 'معلّمو الرياضيات' },
-      count: 'عدد المعلّمين المطابقين: {n}', count1: 'معلّم واحد مطابق', none: 'لا يوجد معلّمون مطابقون لهذا الاختيار بعد. جرّب خياراً آخر.',
+      count: 'عدد المعلّمين المتاحين للحجز الآن: {n}', count1: 'معلّم واحد متاح للحجز الآن', none: 'لا يوجد معلّمون مطابقون لهذا الاختيار بعد. جرّب خياراً آخر.',
       viewProfile: 'عرض الملف', nextAvail: 'أقرب موعد: {t}', speaks: 'يتحدث: {l}', from: 'ابتداءً من',
       samplesNote: 'هذه ملفات تجريبية توضّح شكل المنصّة. الأسعار بالدولار الأمريكي، وسيراها الطلاب بعملتهم المحلية.',
       about: 'نبذة', teaches: 'يدرّس', creds: 'المؤهلات', lessonsH: 'الدروس والأسعار', reviewsH: 'التقييمات',
@@ -1292,7 +1294,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     cont: 'Continue', orEnter: 'or press Enter', forChild: 'I’m signing up for my child', haveAcc2: 'Already have an account?',
     stepOf: 'Step {n} of {t}', lblAge: 'Age',
     tSet: 'Set your price.', tKeep: 'Teach your way.', priceFor: 'Your price for a 60 minute lesson', perWeek: 'Lessons a week',
-    youReceive: 'You receive {p}', tadriisGets: 'Tadriis keeps 15% and pays the card fees. Nothing else is taken out.', monthly: 'About {p} a month',
+    youReceive: 'You receive {p}', tadriisGets: 'Tadriis keeps 15%. Nothing else is taken out.', monthly: 'About {p} a month',
     monthlyL: 'At {n} lessons a week', previewH: 'This is how families will see you. It updates as you type.',
     yourName: 'Your name', headlinePh: 'Your headline appears here.', statusReview: 'Under review. Goes live once approved.', perHour: '60 min lesson'
   });
@@ -1316,7 +1318,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     cont: 'متابعة', orEnter: 'أو اضغط Enter', forChild: 'أسجّل لطفلي', haveAcc2: 'لديك حساب بالفعل؟',
     stepOf: 'الخطوة {n} من {t}', lblAge: 'العمر',
     tSet: 'حدّد سعرك.', tKeep: 'علّم بطريقتك.', priceFor: 'سعرك لدرس مدّته 60 دقيقة', perWeek: 'عدد الدروس أسبوعياً',
-    youReceive: 'تحصل على {p}', tadriisGets: 'يحتفظ تدريس بـ15% ويتحمّل رسوم البطاقات. لا يُخصم أي شيء آخر.', monthly: 'حوالي {p} شهرياً',
+    youReceive: 'تحصل على {p}', tadriisGets: 'يحتفظ تدريس بـ15%. لا يُخصم أي شيء آخر.', monthly: 'حوالي {p} شهرياً',
     monthlyL: 'عند {n} دروس أسبوعياً', previewH: 'هكذا ستظهر للعائلات. يتحدّث أثناء الكتابة.',
     yourName: 'اسمك', headlinePh: 'يظهر عنوانك هنا.', statusReview: 'قيد المراجعة. يُنشر بعد الموافقة.', perHour: 'درس 60 دقيقة'
   });
@@ -1326,9 +1328,9 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
   Object.assign(STR.en, {
     noneYet: 'No teachers have joined yet.', noneYetSub: 'We are reviewing our first applications. Join the waiting list and we will tell you the day teachers go live.', noneYetCta: 'Apply to teach',
     wGender: 'Gender', wGenderHint: 'Shown to families as the picture on your profile.', gMan: 'Man', gWoman: 'Woman', errGender: 'Choose one.',
-    notifyMe: 'Notify me', ntH: 'Hear when teachers go live', ntSub: 'We are approving our first teachers now. Leave your email and we will tell you the day lessons open.', ntWa: 'WhatsApp number (optional)', ntWaHint: 'With country code, for example +971 50 123 4567', ntSubj: 'Subject', ntAny: 'Any subject', ntBtn: 'Notify me', ntDone: 'You are on the list', ntDoneText: 'We will email you as soon as teachers are live.', ntBadEmail: 'Enter a valid email address.', ntBadWa: 'Enter the number with its country code, or leave it empty.', ntTeacher: 'Are you a teacher?',
-    faqH: 'Questions families ask', faq: [['How are teachers checked?', 'Every teacher sends academic certificates (and an ijazah for Quran), a government ID and a selfie. Our team reviews them before a profile goes live.'], ['How do lessons work?', 'Lessons are live video in your browser, with screen sharing and a shared whiteboard. There is nothing to install.'], ['What does a lesson cost?', 'Each teacher sets their own price, and you see it in your own currency before you book. Cancellation and refund rules are shown before you confirm.'], ['When can I book?', 'Online booking and payment are being set up. Join the waiting list and we will email you when teachers are live.']], faqCta: 'Join the waiting list',
-    stripT: [['Choose', 'Pick a subject, a level and a time that suits you.'], ['Book', 'See times in your own timezone and pay by card.'], ['Learn live', 'Join the lesson in your browser. Nothing to install.']], trustT: ['ID and credentials reviewed for every teacher', 'Secure card payments', 'Registered UAE company'],
+    notifyMe: 'Notify me', ntH: 'Hear when new times open', ntSub: 'Leave your email and we will tell you when a teacher opens lessons in the subject you choose.', ntWa: 'WhatsApp number (optional)', ntWaHint: 'With country code, for example +971 50 123 4567', ntSubj: 'Subject', ntAny: 'Any subject', ntBtn: 'Notify me', ntDone: 'You are on the list', ntDoneText: 'We will email you as soon as teachers are live.', ntBadEmail: 'Enter a valid email address.', ntBadWa: 'Enter the number with its country code, or leave it empty.', ntTeacher: 'Are you a teacher?',
+    faqH: 'Questions families ask', faq: [['How are teachers checked?', 'Every teacher sends academic certificates (and an ijazah for Quran), a government ID and a selfie. Our team reviews them before a profile goes live.'], ['How do lessons work?', 'Lessons are live video in your browser, with screen sharing and a shared whiteboard. There is nothing to install.'], ['What does a lesson cost?', 'Each teacher sets their own price, and you see it in your own currency before you book. Cancellation and refund rules are shown before you confirm.'], ['When can I book?', 'Now. Open a teacher’s profile, choose a lesson length and an open time, and book. We email you the payment details, and the lesson is confirmed once your payment is received.']], faqCta: 'Find a teacher',
+    stripT: [['Choose', 'Pick a subject, a level and a time that suits you.'], ['Book', 'See times in your own timezone. We email you how to pay.'], ['Learn live', 'Join the lesson in your browser. Nothing to install.']], trustT: ['ID and credentials reviewed for every teacher', 'Payment held until the lesson is done', 'Registered UAE company'],
     onlineNone: 'First teachers joining soon', onlineN: '{n} {s} teachers', onlineN1: '1 {s} teacher', loadingT: 'Loading…', loadFail: 'Could not load teachers. Refresh the page to try again.',
     gcH: 'Group classes', gcSub: 'Learn alongside other students. You only pay for your own seat.', gcLeft1: '1 seat left', gcLeft: '{n} seats left', gcJoin: 'Join class', gcJoinSign: 'Sign up to join', gcTeacherBy: 'Group class',
     openSoon: 'Opening soon', countSoon: 'These teachers are setting up their calendars. Booking opens soon.',
@@ -1348,9 +1350,9 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
   Object.assign(STR.ar, {
     noneYet: 'لم ينضم أي معلّم بعد.', noneYetSub: 'نراجع الآن أولى الطلبات. انضم إلى قائمة الانتظار وسنخبرك يوم يبدأ المعلّمون.', noneYetCta: 'قدّم طلب التدريس',
     wGender: 'الجنس', wGenderHint: 'يظهر للعائلات كصورة لملفك.', gMan: 'رجل', gWoman: 'امرأة', errGender: 'اختر أحد الخيارين.',
-    notifyMe: 'أبلغني', ntH: 'اعرف متى يبدأ المعلّمون', ntSub: 'نوافق الآن على أول المعلّمين. اترك بريدك الإلكتروني وسنخبرك يوم تُفتح الدروس.', ntWa: 'رقم واتساب (اختياري)', ntWaHint: 'مع رمز الدولة، مثل \u200E+971 50 123 4567\u200E', ntSubj: 'المادة', ntAny: 'أي مادة', ntBtn: 'أبلغني', ntDone: 'أنت على القائمة', ntDoneText: 'سنراسلك بمجرد أن يبدأ المعلّمون.', ntBadEmail: 'أدخل بريداً إلكترونياً صحيحاً.', ntBadWa: 'أدخل الرقم مع رمز الدولة أو اتركه فارغاً.', ntTeacher: 'هل أنت معلّم؟',
-    faqH: 'أسئلة تطرحها العائلات', faq: [['كيف يتم التحقق من المعلّمين؟', 'يرسل كل معلّم شهاداته الأكاديمية (وإجازة للقرآن) وهوية حكومية وصورة شخصية. يراجعها فريقنا قبل نشر الملف.'], ['كيف تتم الدروس؟', 'الدروس فيديو مباشر في متصفحك، مع مشاركة الشاشة وسبورة مشتركة. لا حاجة لتثبيت أي شيء.'], ['كم يكلّف الدرس؟', 'يحدد كل معلّم سعره بنفسه، وتراه بعملتك قبل الحجز. تظهر قواعد الإلغاء والاسترداد قبل أن تؤكد.'], ['متى يمكنني الحجز؟', 'نجهّز الآن الحجز والدفع عبر الإنترنت. انضم إلى قائمة الانتظار وسنراسلك عندما يبدأ المعلّمون.']], faqCta: 'انضم إلى قائمة الانتظار',
-    stripT: [['اختر', 'اختر المادة والمستوى والوقت المناسب لك.'], ['احجز', 'شاهد المواعيد بتوقيتك وادفع بالبطاقة.'], ['تعلّم مباشرة', 'انضم إلى الدرس من متصفحك دون تثبيت أي شيء.']], trustT: ['مراجعة هوية كل معلّم وشهاداته', 'مدفوعات آمنة بالبطاقة', 'شركة مسجّلة في الإمارات'],
+    notifyMe: 'أبلغني', ntH: 'اعرف متى تُفتح مواعيد جديدة', ntSub: 'اترك بريدك الإلكتروني وسنخبرك عندما يفتح معلّم دروساً في المادة التي تختارها.', ntWa: 'رقم واتساب (اختياري)', ntWaHint: 'مع رمز الدولة، مثل \u200E+971 50 123 4567\u200E', ntSubj: 'المادة', ntAny: 'أي مادة', ntBtn: 'أبلغني', ntDone: 'أنت على القائمة', ntDoneText: 'سنراسلك بمجرد أن يبدأ المعلّمون.', ntBadEmail: 'أدخل بريداً إلكترونياً صحيحاً.', ntBadWa: 'أدخل الرقم مع رمز الدولة أو اتركه فارغاً.', ntTeacher: 'هل أنت معلّم؟',
+    faqH: 'أسئلة تطرحها العائلات', faq: [['كيف يتم التحقق من المعلّمين؟', 'يرسل كل معلّم شهاداته الأكاديمية (وإجازة للقرآن) وهوية حكومية وصورة شخصية. يراجعها فريقنا قبل نشر الملف.'], ['كيف تتم الدروس؟', 'الدروس فيديو مباشر في متصفحك، مع مشاركة الشاشة وسبورة مشتركة. لا حاجة لتثبيت أي شيء.'], ['كم يكلّف الدرس؟', 'يحدد كل معلّم سعره بنفسه، وتراه بعملتك قبل الحجز. تظهر قواعد الإلغاء والاسترداد قبل أن تؤكد.'], ['متى يمكنني الحجز؟', 'الآن. افتح ملف المعلّم واختر مدة الدرس وموعداً متاحاً ثم احجز. نرسل إليك تفاصيل الدفع بالبريد، ويتأكّد الدرس عند استلام الدفعة.']], faqCta: 'ابحث عن معلّم',
+    stripT: [['اختر', 'اختر المادة والمستوى والوقت المناسب لك.'], ['احجز', 'شاهد المواعيد بتوقيتك، ونرسل إليك طريقة الدفع بالبريد.'], ['تعلّم مباشرة', 'انضم إلى الدرس من متصفحك دون تثبيت أي شيء.']], trustT: ['مراجعة هوية كل معلّم وشهاداته', 'نحتفظ بالدفعة حتى انتهاء الدرس', 'شركة مسجّلة في الإمارات'],
     onlineNone: 'أول المعلّمين ينضمّون قريباً', onlineN: '{n} معلّم {s}', onlineN1: 'معلّم {s} واحد', loadingT: 'جارٍ التحميل…', loadFail: 'تعذّر تحميل المعلّمين. أعد تحميل الصفحة للمحاولة مرة أخرى.',
     gcH: 'الحصص الجماعية', gcSub: 'تعلّم مع طلاب آخرين. تدفع ثمن مقعدك فقط.', gcLeft1: 'بقي مقعد واحد', gcLeft: 'بقي {n} مقاعد', gcJoin: 'انضم للحصة', gcJoinSign: 'سجّل للانضمام', gcTeacherBy: 'حصة جماعية',
     openSoon: 'يبدأ قريباً', countSoon: 'يجهّز هؤلاء المعلّمون جداولهم. يُفتح الحجز قريباً.',
@@ -1496,10 +1498,10 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
   function optLabel(k, id) { var o = S().cols[k].options.filter(function (x) { return x.id === id; })[0]; return o ? (o.aria || o.label) : ''; }
   function lessonOptions(t) {
     var s = S(), out = [];
-    t.lengths.forEach(function (len) { out.push({ label: s.single + ', ' + len + ' ' + s.min, sub: len + ' ' + s.min, total: price(t, len) }); });
+    t.lengths.forEach(function (len) { out.push({ label: s.single + SEP() + len + ' ' + s.min, sub: len + ' ' + s.min, total: price(t, len) }); });
     t.pk.forEach(function (p) {
       var bl = baseLen(t), per = price(t, bl) * (1 - p[1] / 100);
-      out.push({ label: f(s.pkg, { n: p[0] }) + ', ' + bl + ' ' + s.min, sub: f(s.perLesson, { p: money(per) }) + ', ' + f(s.save, { p: p[1] }), total: per * p[0] });
+      out.push({ label: f(s.pkg, { n: p[0] }) + SEP() + bl + ' ' + s.min, sub: f(s.perLesson, { p: money(per) }) + SEP() + f(s.save, { p: p[1] }), total: per * p[0] });
     });
     return out;
   }
@@ -1754,12 +1756,30 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     return s.errGeneric;
   }
   function firstName(n) { return String(n || '').split(' ')[0]; }
+  var REG = null, LREV = null;
+  function arCountry(n) {
+    n = String(n || '').trim(); if (!n || /[\u0600-\u06FF]/.test(n)) return n;
+    try {
+      if (!REG) { REG = {}; var en = new Intl.DisplayNames(['en'], { type: 'region' }); for (var i = 65; i < 91; i++) for (var j = 65; j < 91; j++) { var c = String.fromCharCode(i, j), nm; try { nm = en.of(c); } catch (e) { continue; } if (nm && nm !== c) REG[nm.toLowerCase()] = c; } }
+      var code = REG[n.toLowerCase()]; return code ? new Intl.DisplayNames(['ar'], { type: 'region' }).of(code) : n;
+    } catch (e) { return n; }
+  }
+  function arLangs(v) {
+    v = String(v || '').trim(); if (!v) return v;
+    try {
+      if (!LREV) { LREV = {}; var en = new Intl.DisplayNames(['en'], { type: 'language' }); 'ar en fr ur hi es de tr fa ru zh bn ml ta tl id ms so sw it pt ps ku he ja ko nl pl uk am ha yo'.split(' ').forEach(function (c) { LREV[en.of(c).toLowerCase()] = c; }); }
+      var ar = new Intl.DisplayNames(['ar'], { type: 'language' });
+      return v.split(/\s*(?:,|،|&|\band\b|\/)\s*/i).filter(Boolean).map(function (p) { var c = LREV[p.toLowerCase()]; return c ? ar.of(c) : p; }).join('، ');
+    } catch (e) { return v; }
+  }
+  function SEP() { return state.lang === 'ar' ? '، ' : ', '; }
+  function ordOffers(k, ids) { var o = STR.en.cols[k].options.map(function (x) { return x.id; }); return ids.slice().sort(function (a, b) { return o.indexOf(a) - o.indexOf(b); }); }
   function toTeachers(a) {
     var cut = String(a.bio || '').replace(/\s+/g, ' ').trim(), head = cut.split(/(?<=[.!?؟])\s/)[0]; if (head.length > 140) head = head.slice(0, 137) + '…';
     var rate = usdOf(a.rate, a.currency);
     var lc = Object.keys(LANGS).filter(function (c2) { return String(a.langs || '').toLowerCase().indexOf(LANGS[c2].toLowerCase()) !== -1 || (c2 === 'ar' && /[؀-ۿ]/.test(a.langs || '')); });
     return a.subjects.map(function (k) {
-      return { id: 't' + a.id + k, k: k, gender: a.gender || '', name: [a.name, a.name], ini: [a.name.charAt(0), a.name.charAt(0)], country: [a.country || '', a.country || ''], langs: [a.langs || '', a.langs || ''],
+      return { id: 't' + a.id + k, k: k, gender: a.gender || '', name: [a.name, a.name], ini: [a.name.charAt(0), a.name.charAt(0)], country: [a.country || '', arCountry(a.country)], langs: [a.langs || '', arLangs(a.langs)],
         head: [head, head], about: [a.bio, a.bio], creds: [[], []], who: [a.levels || '', a.levels || ''], offers: (a.offers && a.offers[k]) || [], lengths: a.lengths && a.lengths.length ? a.lengths : [60],
         rate: rate, pk: [], next: null, times: [], soon: 0, lc: lc, years: a.years || 0, live: true, aid: a.id, ready: !!a.ready };
     });
@@ -1802,7 +1822,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       + '<input id="q" type="search" autocomplete="off" placeholder="' + esc(s.searchPh) + '"><button type="submit">' + esc(s.searchBtn) + '</button></form><p class="search-msg" id="searchMsg" role="status"></p><p class="choose-cta"><a class="btn btn-ghost" href="#choose">' + esc(s.chBtn) + '</a></p></div>'
       + '<div class="srows">' + rows + '</div></div></section>';
     html += '<div class="hs-strip rise d3">' + s.stripT.map(function (t, i) { return '<div class="st st' + i + '"><h3>' + esc(t[0]) + '</h3><p>' + esc(t[1]) + '</p></div>'; }).join('') + '</div>';
-    html += '<section class="faq" aria-labelledby="faqH"><h2 id="faqH">' + esc(s.faqH) + '</h2>' + s.faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join('') + '<p class="faq-cta"><a class="btn btn-primary" href="#notify">' + esc(s.faqCta) + '</a></p></section>';
+    html += '<section class="faq" aria-labelledby="faqH"><h2 id="faqH">' + esc(s.faqH) + '</h2>' + s.faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join('') + '<p class="faq-cta"><a class="btn btn-primary" href="#choose">' + esc(s.faqCta) + '</a></p></section>';
     html += trustHtml();
     return html;
   }
@@ -1815,7 +1835,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       var prev = col.querySelector('.pv');
       if (sel) {
         prev.innerHTML = matchT(k, sel).slice(0, 3).map(function (t) {
-          return '<a href="#teacher-' + t.id + '"><span class="tsq sm" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, L()) + '</span>' + '<span><span class="tn">' + esc(t.name[L()]) + '</span>' + (t.next ? '<br><span class="ta">' + esc(f(s.nextAvail, { t: t.next[L()] })) + '</span>' : t.ready ? '' : '<br><span class="ta">' + esc(s.openSoon) + '</span>') + '</span><span class="tp">' + esc(s.from) + ' ' + money(minPrice(t)) + '</span></a>';
+          return '<a href="#teacher-' + t.id + '"><span class="tsq sm" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, L()) + '</span>' + '<span><span class="tn" dir="auto">' + esc(t.name[L()]) + '</span>' + (t.next ? '<br><span class="ta">' + esc(f(s.nextAvail, { t: t.next[L()] })) + '</span>' : t.ready ? '' : '<br><span class="ta">' + esc(s.openSoon) + '</span>') + '</span><span class="tp">' + esc(s.from) + ' ' + money(minPrice(t)) + '</span></a>';
         }).join('');
       }
       prev.hidden = !sel;
@@ -1853,14 +1873,14 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     list.forEach(function (t) {
       var bars = '';
       for (var h = 6; h <= 23; h++) { var on = t.times.indexOf(h) !== -1; bars += '<span' + (on ? ' class="on"' : '') + ' style="height:' + (on ? 16 + (h * 7 + hash(t.id)) % 18 : 8) + 'px"></span>'; }
-      var times = t.times.slice().sort(function (a, b) { return a - b; }).map(hh).join(', ');
+      var times = t.times.slice().sort(function (a, b) { return a - b; }).map(hh).join(SEP());
       html += '<a class="trow" href="#teacher-' + t.id + '"><span class="tsq" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, l) + '</span>'
-        + '<span><span class="t-name">' + esc(t.name[l]) + '</span><p class="t-head">' + esc(t.head[l]) + '</p>' + (t.country[l] ? '<p class="t-meta">' + esc(f(s.basedL, { c: t.country[l], l: t.langs[l] || '—' })) + '</p>' : '') + '</span>'
+        + '<span><span class="t-name" dir="auto">' + esc(t.name[l]) + '</span><p class="t-head" dir="auto">' + esc(t.head[l]) + '</p>' + (t.country[l] ? '<p class="t-meta">' + esc(f(s.basedL, { c: t.country[l], l: t.langs[l] || '—' })) + '</p>' : '') + '</span>'
         + '<span class="bars-col">' + (t.times.length ? '<span class="bars" role="img" aria-label="' + esc(s.freeToday + ': ' + times) + '">' + bars + '</span><span class="t-av">' + esc(s.freeToday) + '</span>' : '') + '</span>'
         + '<span class="price-col"><span class="t-price">' + esc(money(minPrice(t))) + ' <small>/ ' + t.lengths[0] + ' ' + esc(s.min) + '</small></span>' + (t.next ? '<span class="t-next"><span class="dot" aria-hidden="true"></span>' + esc(f(s.nextAvail, { t: t.next[l] })) + '</span>' : '') + (t.ready ? '' : '<span class="t-soon">' + esc(s.openSoon) + '</span>') + '</span>'
         + '<span class="open">' + esc(s.viewProfile) + '</span></a>';
     });
-    html += '</div>' + (shownCur() !== 'USD' ? '<p class="note" style="margin-top:var(--s4)">' + esc(f(s.curNote, { c: shownCur() })) + '</p>' : '') + '</section></div>';
+    html += '</div>' + (shownCur() !== 'USD' ? '<p class="note" style="margin-top:var(--s4)">' + esc(f(s.curNote, { c: state.lang === 'ar' ? curName(shownCur()) : shownCur() })) + '</p>' : '') + '</section></div>';
     return html;
   }
 
@@ -1892,7 +1912,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       if (c.g && t.chG) tags.push(c.g === 'f' ? s.chGf : s.chGm);
       if (c.pri === 'exp' && t.years) tags.push(f(s.chTYears, { n: t.years }));
       return '<a class="trow" href="#teacher-' + t.id + '"><span class="tsq" data-k="' + c.k + '" aria-hidden="true">' + tAvatar(t, l) + '</span>'
-        + '<span><span class="t-name">' + esc(t.name[l]) + '</span><p class="t-head">' + esc(t.head[l]) + '</p>' + (tags.length ? '<p class="t-meta">' + tags.map(esc).join(' · ') + '</p>' : '') + '</span><span class="bars-col"></span>'
+        + '<span><span class="t-name" dir="auto">' + esc(t.name[l]) + '</span><p class="t-head" dir="auto">' + esc(t.head[l]) + '</p>' + (tags.length ? '<p class="t-meta">' + tags.map(esc).join(' · ') + '</p>' : '') + '</span><span class="bars-col"></span>'
         + '<span class="price-col"><span class="t-price">' + esc(money(minPrice(t))) + ' <small>/ ' + t.lengths[0] + ' ' + esc(s.min) + '</small></span>' + (t.next ? '<span class="t-next"><span class="dot" aria-hidden="true"></span>' + esc(f(s.nextAvail, { t: t.next[l] })) + '</span>' : '') + (t.ready ? '' : '<span class="t-soon">' + esc(s.openSoon) + '</span>') + '</span>'
         + '<span class="open">' + esc(s.viewProfile) + '</span></a>';
     }
@@ -1928,18 +1948,18 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     var o = opts[b.opt] || opts[0];
     var when = b.time != null ? (dl[b.day].wd + ' ' + dl[b.day].n + (state.lang === 'ar' ? '، ' : ', ') + fmtTime(b.time)) : '—';
     html += '<div>' + backLink('#teachers-' + k) + '</div><div class="prof"><div class="prof-main">';
-    html += '<section class="prof-hero"><span class="tsq big" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, l) + '</span>' + '<div style="display:flex;flex-direction:column;gap:var(--s4);flex:1;min-width:240px"><h1 class="name">' + esc(t.name[l]) + '</h1><p class="lead">' + esc(t.head[l]) + '</p></div></section>';
+    html += '<section class="prof-hero"><span class="tsq big" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, l) + '</span>' + '<div style="display:flex;flex-direction:column;gap:var(--s4);flex:1;min-width:240px"><h1 class="name" dir="auto">' + esc(t.name[l]) + '</h1><p class="lead" dir="auto">' + esc(t.head[l]) + '</p></div></section>';
     html += '<ul class="verif" aria-label="' + esc(s.verifiedL) + '"><li>' + ICON.shield + esc(s.approvedL) + '</li></ul>';
     var prow = function (lab, v) { return v ? '<div><span>' + esc(lab) + '</span><span>' + esc(v) + '</span></div>' : ''; };
-    html += '<section class="sec"><div class="rows">' + prow(s.basedIn, t.country[l]) + prow(s.speaksL, t.langs[l]) + prow(s.whoL, t.who[l]) + prow(s.yearsL, t.years ? f(s.yearsV, { n: t.years }) : '') + prow(s.lengthsL, t.lengths.join(', ') + ' ' + s.min) + '</div></section>';
-    html += '<section class="sec"><h2>' + esc(s.about) + '</h2><p>' + esc(t.about[l]) + '</p></section>';
-    html += '<section class="sec"><h2>' + esc(s.teachesL) + '</h2><p>' + esc(s.cols[k].title + (t.offers.length ? ': ' + t.offers.map(function (id) { return optLabel(k, id); }).join(', ') : '')) + '</p></section>';
+    html += '<section class="sec"><div class="rows">' + prow(s.basedIn, t.country[l]) + prow(s.speaksL, t.langs[l]) + prow(s.whoL, t.who[l]) + prow(s.yearsL, t.years ? f(s.yearsV, { n: t.years }) : '') + prow(s.lengthsL, t.lengths.join(SEP()) + ' ' + s.min) + '</div></section>';
+    html += '<section class="sec"><h2>' + esc(s.about) + '</h2><p dir="auto">' + esc(t.about[l]) + '</p></section>';
+    html += '<section class="sec"><h2>' + esc(s.teachesL) + '</h2><p>' + esc(s.cols[k].title + (t.offers.length ? ': ' + ordOffers(k, t.offers).map(function (id) { return optLabel(k, id); }).join(SEP()) : '')) + '</p></section>';
     html += classesSection(t);
-    html += '<section class="sec"><h2>' + esc(s.lessonsH) + '</h2><div class="rows">' + opts.map(function (x, i) { return '<div' + (i === b.opt ? ' class="cur"' : '') + '><span style="color:var(--text)">' + esc(x.label) + '<br><small style="color:var(--muted);font-size:13.5px">' + esc(x.sub) + '</small></span><span class="p">' + esc(money(x.total)) + '</span></div>'; }).join('') + '</div></section>';
+    html += '<section class="sec"><h2>' + esc(s.lessonsH) + '</h2><div class="rows">' + opts.map(function (x, i) { return '<div' + (i === t.lengths.indexOf(bkMin(t)) ? ' class="cur"' : '') + '><span style="color:var(--text)">' + esc(x.label) + '<br><small style="color:var(--muted);font-size:13.5px">' + esc(x.sub) + '</small></span><span class="p">' + esc(money(x.total)) + '</span></div>'; }).join('') + '</div></section>';
     if (t.creds[l].length) html += '<section class="sec"><h2>' + esc(s.creds) + '</h2><ul class="verif">' + t.creds[l].map(function (c) { return '<li>' + ICON.shield + '<span>' + esc(c) + '</span></li>'; }).join('') + '</ul></section>';
     html += '<section class="sec"><h2>' + esc(s.reviewsH) + '</h2><p>' + esc(s.noReviews) + '</p></section></div>';
     html += bookPanel(t, o) + '</div>';
-    if (shownCur() !== 'USD') html += '<p class="note">' + esc(f(s.curNote, { c: shownCur() })) + '</p>';
+    if (shownCur() !== 'USD') html += '<p class="note">' + esc(f(s.curNote, { c: state.lang === 'ar' ? curName(shownCur()) : shownCur() })) + '</p>';
     return html;
   }
 
@@ -2029,7 +2049,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
     if (c.err) return h + '<p class="err" role="alert">' + esc(s.errNet) + '</p><button type="button" class="btn btn-ghost" data-act="bkretry">' + esc(s.bkRetry) + '</button></aside>';
     if (!d.open) return soonPanel(o);
     if (!d.bookable) return h + '<p class="note" style="font-size:16px;color:var(--soft)">' + esc(s.bkNotYet) + '</p></aside>';
-    if (!d.slots.length) return h + '<p class="note" style="font-size:16px;color:var(--soft)">' + esc(s.bkNone) + '</p></aside>';
+    if (!d.slots.length) return h + '<p class="note" style="font-size:16px;color:var(--soft)">' + esc(s.bkNone) + '</p><p><a class="btn btn-ghost" href="#notify-' + t.k + '">' + esc(s.notifyMe) + '</a></p></aside>';
     var groups = [], idx = {};
     d.slots.forEach(function (ms) { var k = bkKey(ms); if (!(k in idx)) { idx[k] = groups.length; groups.push({ k: k, ms: ms, list: [] }); } groups[idx[k]].list.push(ms); });
     if (!(B.day in idx)) B.day = groups[0].k;
@@ -2280,11 +2300,11 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
   }
   function subjLines() {
     var s = S(), d = state.wiz.data;
-    return KEYS.filter(function (k) { return d.subjects[k]; }).map(function (k) { return s.cols[k].title + (d.subjects[k].length ? ': ' + d.subjects[k].map(function (id) { return optLabel(k, id); }).join(', ') : ''); });
+    return KEYS.filter(function (k) { return d.subjects[k]; }).map(function (k) { return s.cols[k].title + (d.subjects[k].length ? ': ' + ordOffers(k, d.subjects[k]).map(function (id) { return optLabel(k, id); }).join(SEP()) : ''); });
   }
   function rateSummary() {
     var s = S(), r = state.wiz.data.rates;
-    return [30, 45, 60, 90].filter(function (len) { return r[len].on && parseFloat(r[len].p) > 0; }).map(function (len) { return len + ' ' + s.min + ': ' + fmtC(r[len].p); }).join(', ');
+    return [30, 45, 60, 90].filter(function (len) { return r[len].on && parseFloat(r[len].p) > 0; }).map(function (len) { return len + ' ' + s.min + ': ' + fmtC(r[len].p); }).join(SEP());
   }
   function previewPrice() {
     var r = state.wiz.data.rates[60], p = parseFloat(r.p);
@@ -2380,7 +2400,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
   /* ================= Terms and Privacy ================= */
   var LEGAL = {
     en: {
-      updated: 'Version of 22 November 2026',
+      updated: 'Version of 26 November 2026',
       terms: { title: 'Terms of use', intro: 'These Terms apply when you use Tadriis (tadriis.com and teacher.tadriis.com). By ticking the box when you sign up, or by using Tadriis, you agree to them. If you do not agree, please do not use Tadriis.', s: [
         ['1. Who we are', ['Tadriis provides education consultancy and educational support services. We help students and parents choose a suitable independent teacher of Arabic, Quran and Islamic studies, or Math, arrange lessons with that teacher, and provide the tools to book, pay and meet online.', 'Tadriis is a part of Professionals for Training & Consulting LLC, a limited liability company licensed by the Sharjah Media City Free Zone Authority (Shams), Sharjah, United Arab Emirates, licence no. 2219525.01. You can reach us at master@tadriis.com.']],
         ['2. What Tadriis is, and is not', ['Tadriis is an education marketplace, an intermediary between teachers and families, and not an educational institution.', 'Our service is education consultancy and support. We list teachers, help families compare them and arrange lessons, and provide booking, scheduling, payment handling and an online classroom tool for teachers and families to use.', 'Tadriis does not teach. We do not set a syllabus or curriculum, mark work, give grades or certificates, or promise any learning result. The classroom is a tool we provide, and the teaching is done by the teacher.', 'Teachers are independent professionals. They are not our employees, agents or partners. They decide what they teach and how, and they set their own rates.', 'A lesson is an agreement between the student (or parent) and the teacher. Tadriis is not a school or licensed educational institution and does not issue accredited qualifications.', 'We review teacher applications before a teacher is listed. A review is not a guarantee of quality, results or suitability, and we cannot check everything a teacher tells us. Please use your own judgement. Parents stay responsible for supervising their children.']],
@@ -2412,7 +2432,7 @@ nav.top .signup{padding:var(--s2) var(--s4);font-size:14px;border-radius:8px;lin
       ] }
     },
     ar: {
-      updated: 'إصدار 22 نوفمبر 2026',
+      updated: 'إصدار 26 نوفمبر 2026',
       terms: { title: 'شروط الاستخدام', intro: 'تسري هذه الشروط عند استخدامك تدريس (tadriis.com وteacher.tadriis.com). بوضع علامة في المربع عند التسجيل أو باستخدامك تدريس فإنك توافق عليها. وإن لم توافق فيُرجى عدم استخدام تدريس.', s: [
         ['1. من نحن', ['تقدّم تدريس خدمات الاستشارات التعليمية والدعم التعليمي. نساعد الطلاب وأولياء الأمور على اختيار معلّم مستقل مناسب في اللغة العربية أو القرآن والعلوم الإسلامية أو الرياضيات، وترتيب الدروس معه، ونوفّر أدوات الحجز والدفع واللقاء عبر الإنترنت.', 'تدريس جزء من المحترفون للتدريب والاستشارات ذ م م، وهي شركة ذات مسؤولية محدودة مرخّصة من هيئة مدينة الشارقة للإعلام - المنطقة الحرة (شمس) في الشارقة بدولة الإمارات العربية المتحدة، رخصة رقم 2219525.01. يمكنك مراسلتنا على master@tadriis.com.']],
         ['2. ما هي تدريس وما ليست كذلك', ['تدريس سوق تعليمي ووسيط بين المعلّمين والأسر، وليست مؤسسة تعليمية.', 'خدمتنا هي الاستشارات التعليمية والدعم. نعرض المعلّمين ونساعد الأسر على المقارنة بينهم وترتيب الدروس، ونوفّر الحجز والجدولة ومعالجة الدفع وأداة فصل إلكتروني يستخدمها المعلّمون والأسر.', 'تدريس لا تُدرّس. لا نضع منهجاً دراسياً ولا نصحّح الأعمال ولا نمنح درجات أو شهادات ولا نعد بأي نتيجة تعليمية. الفصل أداة نوفّرها، والتدريس يقوم به المعلّم.', 'المعلّمون مهنيون مستقلون، وليسوا موظفين لدينا ولا وكلاء ولا شركاء. هم من يقرّر ما يدرّسونه وكيف، ويحدّدون أسعارهم بأنفسهم.', 'الدرس اتفاق بين الطالب (أو وليّ أمره) والمعلّم. تدريس ليست مدرسة ولا مؤسسة تعليمية مرخّصة ولا تصدر مؤهلات معتمدة.', 'نراجع طلبات المعلّمين قبل إدراجهم. والمراجعة ليست ضماناً للجودة أو النتائج أو الملاءمة، ولا نستطيع التحقق من كل ما يذكره المعلّم. يُرجى استخدام تقديرك الخاص، ويبقى أولياء الأمور مسؤولين عن الإشراف على أبنائهم.']],
