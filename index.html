@@ -1951,7 +1951,7 @@ html[dir=rtl] main [dir=auto]{text-align:right}html[dir=ltr] main [dir=auto]{tex
     html += '<section class="prof-hero"><span class="tsq big" data-k="' + k + '" aria-hidden="true">' + tAvatar(t, l) + '</span>' + '<div style="display:flex;flex-direction:column;gap:var(--s4);flex:1;min-width:240px"><h1 class="name" dir="auto">' + esc(t.name[l]) + '</h1><p class="lead" dir="auto">' + esc(t.head[l]) + '</p></div></section>';
     html += '<ul class="verif" aria-label="' + esc(s.verifiedL) + '"><li>' + ICON.shield + esc(s.approvedL) + '</li></ul>';
     var prow = function (lab, v) { return v ? '<div><span>' + esc(lab) + '</span><span>' + esc(v) + '</span></div>' : ''; };
-    html += '<section class="sec"><div class="rows">' + prow(s.basedIn, t.country[l]) + prow(s.speaksL, t.langs[l]) + prow(s.whoL, t.who[l]) + prow(s.yearsL, t.years ? f(s.yearsV, { n: t.years }) : '') + prow(s.lengthsL, t.lengths.join(SEP()) + ' ' + s.min) + '</div></section>';
+    html += '<section class="sec"><div class="rows">' + prow(s.basedIn, t.country[l]) + prow(s.speaksL, t.langs[l]) + prow(s.whoL, t.offers.length ? '' : t.who[l]) + prow(s.yearsL, t.years ? f(s.yearsV, { n: t.years }) : '') + prow(s.lengthsL, t.lengths.join(SEP()) + ' ' + s.min) + '</div></section>';
     html += '<section class="sec"><h2>' + esc(s.about) + '</h2><p dir="auto">' + esc(t.about[l]) + '</p></section>';
     html += '<section class="sec"><h2>' + esc(s.teachesL) + '</h2><p>' + esc(s.cols[k].title + (t.offers.length ? ': ' + ordOffers(k, t.offers).map(function (id) { return optLabel(k, id); }).join(SEP()) : '')) + '</p></section>';
     html += classesSection(t);
